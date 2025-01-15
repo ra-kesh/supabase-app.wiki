@@ -22,15 +22,6 @@ Config.toml - contains a complete working configuration that CLI uses to run the
 - `cd` into `supabase` folder , call `npx supabase start
 - it will take some time and provide you with something like below
 
-`
-         API URL: http://localhost:54321 
-     GraphQL URL: http://localhost:54321/graphql/v1
-          DB URL: postgresql://postgres...
-      Studio URL: http://localhost:54323
-    Inbucket URL: http://localhost:54324
-      JWT secret: osdmvkosdmvkkmsdavklmds...
-        anon key: dsvjklodvmklsmdvkmds...
-service_role key: sdlkvnkljdsnvk;lsdnvk;ldsnvk...”
+![Screenshot 2025-01-15 at 8 24 38 PM](https://github.com/user-attachments/assets/534814ea-4771-4101-9b72-5e7941a052d4)
 
-`
 - save all these somewhere if you want
