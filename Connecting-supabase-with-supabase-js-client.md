@@ -13,13 +13,7 @@
 
 - create a file called `project/src/supabase-utils/browserClient.js`
 
-`import { createBrowserClient } from "@supabase/ssr";
-export const getSupabaseBrowserClient = () =>
-  createBrowserClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL as string,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY as string
-  );
-`
+https://gist.github.com/ra-kesh/11a5af3e935f0d3b0e331188b10f8fb7
 
 - this complimentary package from `@supabase/ssr` is a framework independent wrapper
 - used to make cookie management easy on both frontned and backend
